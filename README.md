@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=🛡️%20SOC%20Analyst%20Roadmap%202026-27&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=India%20%26%20Global%20%E2%80%A2%2010%20Phases%20%E2%80%A2%2020%20Projects%20%E2%80%A2%20Zero%20to%20AI-Powered%20SOC&descAlignY=55&descSize=16&descColor=8b949e" width="100%"/>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=%F0%9F%9B%A1%EF%B8%8F%20SOC%20Analyst%20Roadmap%202026-27&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=India%20and%20Global%20%E2%80%A2%2010%20Phases%20%E2%80%A2%2020%20Projects%20%E2%80%A2%20Zero%20to%20AI-Powered%20SOC&descAlignY=55&descSize=16&descColor=8b949e" width="100%" alt="SOC Analyst Roadmap 2026-27 Header"/>
 
 <br/>
@@ -14,7 +13,6 @@
 
 <br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&repeat=true&width=720&height=55&lines=SOC+Analyst+2026-27%3A+Zero+to+AI-Powered+SOC+Analyst;India+%26+Global+Hiring+%E2%80%A2+10+Phases+%E2%80%A2+600+Hours;SIEM+%E2%80%A2+EDR+%E2%80%A2+Cloud+Identity+%E2%80%A2+SOAR+%E2%80%A2+AI+Security" alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&repeat=true&width=720&height=55&lines=SOC+Analyst+2026-27%3A+Zero+to+AI-Powered+SOC+Analyst;India+and+Global+Hiring+%E2%80%A2+10+Phases+%E2%80%A2+600+Hours;SIEM+%E2%80%A2+EDR+%E2%80%A2+Cloud+Identity+%E2%80%A2+SOAR+%E2%80%A2+AI+Security" alt="Typing SVG" /></a>
 
 <br/>
